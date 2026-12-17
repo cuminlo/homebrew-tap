@@ -1,6 +1,6 @@
 cask "foldclip" do
-  version "0.1.0"
-  sha256 "ff93d04a4f6389dd4625ac9e41ce544a3b188cabc84cb6073b606ea26c743e91"
+  version "0.1.1"
+  sha256 "9d27d4230eb7d041e89f8f95fcce358cb9418d7312df1cdd0a289c8262f2c385"
 
   url "https://github.com/cuminlo/foldclip/releases/download/v#{version}/Foldclip-#{version}-arm64.zip"
   name "Foldclip"
@@ -24,9 +24,10 @@ cask "foldclip" do
   ]
 
   caveats <<~EOS
-    Foldclip is currently ad-hoc signed and this cask clears com.apple.quarantine during installation.
-    After upgrading, if auto-paste or cursor positioning stops working, re-enable Foldclip under:
-      System Settings -> Privacy & Security -> Accessibility
+    Foldclip is self-signed and this cask clears com.apple.quarantine during installation.
+    The signing certificate stays the same across releases, so the Accessibility grant survives upgrades.
+    Upgrading from 0.1.0 (ad-hoc signed) needs the grant once more; macOS does not prompt, so turn Foldclip
+    off and on again under System Settings -> Privacy & Security -> Accessibility, then relaunch Foldclip.
     Uninstalling or running --zap only removes the Local Cache and local preferences; your Sync Folder is never touched.
   EOS
 end
