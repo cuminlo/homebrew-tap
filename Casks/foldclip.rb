@@ -1,6 +1,6 @@
 cask "foldclip" do
-  version "0.1.1"
-  sha256 "9d27d4230eb7d041e89f8f95fcce358cb9418d7312df1cdd0a289c8262f2c385"
+  version "0.2.0"
+  sha256 "01359a630c2c3464d05c6286fe15af54acaa16db3e70ce74288c14ab26dd2410"
 
   url "https://github.com/cuminlo/foldclip/releases/download/v#{version}/Foldclip-#{version}-arm64.zip"
   name "Foldclip"
