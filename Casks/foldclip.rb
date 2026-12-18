@@ -1,6 +1,6 @@
 cask "foldclip" do
-  version "0.2.0"
-  sha256 "01359a630c2c3464d05c6286fe15af54acaa16db3e70ce74288c14ab26dd2410"
+  version "0.2.1"
+  sha256 "67ff6b7bd7e570341af537dc145e9fcfd9fbc568799dbf54f64bf61543535b6c"
 
   url "https://github.com/cuminlo/foldclip/releases/download/v#{version}/Foldclip-#{version}-arm64.zip"
   name "Foldclip"
@@ -26,8 +26,6 @@ cask "foldclip" do
   caveats <<~EOS
     Foldclip is self-signed and this cask clears com.apple.quarantine during installation.
     The signing certificate stays the same across releases, so the Accessibility grant survives upgrades.
-    Upgrading from 0.1.0 (ad-hoc signed) needs the grant once more; macOS does not prompt, so turn Foldclip
-    off and on again under System Settings -> Privacy & Security -> Accessibility, then relaunch Foldclip.
     Uninstalling or running --zap only removes the Local Cache and local preferences; your Sync Folder is never touched.
   EOS
 end
